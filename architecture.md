@@ -37,6 +37,11 @@ Edit and test `D:\Codes\Imervue\plugins\<name>\` → commit in Imervue (`git add
 `/plugins/` is gitignored there) → copy the directory into the matching category here (delete it
 for a removed plugin) → commit and push to `main` → users pick it in Imervue's plugin downloader.
 
+The Desktop Pet Integrations plugin loads its controller definitions only when Rigora
+is installed in the host Python environment. The plugin remains discoverable without
+Rigora and shows a disabled menu notice. Controller bases and chat-command parsing
+come from `rigora.desktop_pet`; no legacy `Imervue.desktop_pet` implementation is used.
+
 ## 4. Extension points
 
 - New feature plugin: `plugins/<name>/__init__.py` + the plugin module (convention

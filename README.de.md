@@ -43,7 +43,7 @@ Plugins, die ein umfangreiches Paket benötigen (onnxruntime, rembg, OpenCV, ...
 | `plugins/cloud_share` | Lädt das aktuelle Bild zu WebDAV oder Imgur hoch (nur HTTPS) | — |
 | `plugins/npr_filters` | Stile: Bleistiftskizze, Ölmalerei, Aquarell und Strichzeichnung | opencv-python |
 | `plugins/object_splitter` | Entfernt den Hintergrund und speichert jedes Objekt als eigenes transparentes PNG | rembg, onnxruntime |
-| `plugins/pet_integrations` | Lässt das Desktop-Pet auf OBS-Ereignisse, Twitch-Chat-Stichwörter, einen lokalen Webhook und Windows-Benachrichtigungen reagieren; zugleich das Beispiel für ein Desktop-Pet-Plugin | obs-websocket-py (OBS), winrt (Windows-Benachrichtigungen), bei der ersten Nutzung installiert; ein Imervue mit dem Hook `on_pet_created` |
+| `plugins/pet_integrations` | Lässt das Desktop-Pet auf OBS-Ereignisse, Twitch-Chat-Stichwörter, einen lokalen Webhook und Windows-Benachrichtigungen reagieren; zugleich das Beispiel für ein Desktop-Pet-Plugin | Rigora; obs-websocket-py (OBS), winrt (Windows-Benachrichtigungen), bei der ersten Nutzung installiert; ein Imervue mit dem Hook `on_pet_created` |
 | `plugins/png_to_icon` | Wandelt ein PNG in `.png`- und `.ico`-Symbole in mehreren Größen um | — |
 | `plugins/portrait_mode` | Verschwimmt den Hintergrund hinter dem erkannten Motiv | rembg, onnxruntime |
 | `plugins/safety_review` | Erkennt und verpixelt explizite Bereiche, mit manuellem Editor und Datensatz-Export | nudenet + onnxruntime (Fotos), ultralytics + huggingface_hub (Anime) |
@@ -51,6 +51,8 @@ Plugins, die ein umfangreiches Paket benötigen (onnxruntime, rembg, OpenCV, ...
 | `languages/spanish_translation` | Fügt dem Sprachmenü Spanisch (Español) hinzu | — |
 
 „—" bedeutet, dass das Plugin mit den Standardabhängigkeiten von Imervue läuft.
+
+Die Desktop-Haustier-Integration benötigt Rigora in der Python-Umgebung von Imervue. Ohne Rigora wird das Plugin weiterhin geladen und zeigt einen deaktivierten Hinweis; die Netzwerk-Listener starten nicht.
 
 ## Ein Plugin schreiben
 

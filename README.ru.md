@@ -43,7 +43,7 @@ GPU Develop остаётся необязательным ускорителем
 | `plugins/cloud_share` | Загружает текущее изображение в WebDAV или Imgur (только HTTPS) | — |
 | `plugins/npr_filters` | Стили: карандашный набросок, масляная живопись, акварель и контурный рисунок | opencv-python |
 | `plugins/object_splitter` | Удаляет фон и сохраняет каждый объект как отдельный прозрачный PNG | rembg, onnxruntime |
-| `plugins/pet_integrations` | Питомец на рабочем столе реагирует на события OBS, ключевые слова чата Twitch, локальный вебхук и уведомления Windows; заодно пример плагина для питомца | obs-websocket-py (OBS), winrt (уведомления Windows), ставятся при первом использовании; Imervue с хуком `on_pet_created` |
+| `plugins/pet_integrations` | Питомец на рабочем столе реагирует на события OBS, ключевые слова чата Twitch, локальный вебхук и уведомления Windows; заодно пример плагина для питомца | Rigora; obs-websocket-py (OBS), winrt (уведомления Windows), ставятся при первом использовании; Imervue с хуком `on_pet_created` |
 | `plugins/png_to_icon` | Преобразует PNG в значки `.png` и `.ico` нескольких размеров | — |
 | `plugins/portrait_mode` | Размывает фон за обнаруженным объектом | rembg, onnxruntime |
 | `plugins/safety_review` | Обнаруживает и заштриховывает мозаикой откровенные области, с ручным редактором и экспортом набора данных | nudenet + onnxruntime (фото), ultralytics + huggingface_hub (аниме) |
@@ -51,6 +51,8 @@ GPU Develop остаётся необязательным ускорителем
 | `languages/spanish_translation` | Добавляет испанский (Español) в меню языков | — |
 
 «—» означает, что плагин работает на стандартных зависимостях Imervue.
+
+Для интеграции настольных питомцев требуется Rigora в среде Python Imervue. Без Rigora плагин загружается и показывает неактивное уведомление; сетевые обработчики не запускаются.
 
 ## Написание плагина
 

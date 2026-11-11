@@ -43,7 +43,7 @@ GPU 显影保留为可选批量加速。新批量导出对话框默认 CPU，需
 | `plugins/cloud_share` | 把当前图片上传到 WebDAV 或 Imgur（仅限 HTTPS） | — |
 | `plugins/npr_filters` | 铅笔素描、油画、水彩与线稿风格 | opencv-python |
 | `plugins/object_splitter` | 移除背景并把每个物体各自保存为透明 PNG | rembg、onnxruntime |
-| `plugins/pet_integrations` | 让桌面宠物响应 OBS 事件、Twitch 聊天关键词、本机 Webhook 和 Windows 通知；也是桌面宠物插件的示例 | obs-websocket-py（OBS）、winrt（Windows 通知），首次使用时安装；需要带 `on_pet_created` 钩子的 Imervue |
+| `plugins/pet_integrations` | 让桌面宠物响应 OBS 事件、Twitch 聊天关键词、本机 Webhook 和 Windows 通知；也是桌面宠物插件的示例 | Rigora; obs-websocket-py（OBS）、winrt（Windows 通知），首次使用时安装；需要带 `on_pet_created` 钩子的 Imervue |
 | `plugins/png_to_icon` | 把 PNG 转换为多尺寸的 `.png` 与 `.ico` 图标 | — |
 | `plugins/portrait_mode` | 模糊检测到的主体背后的背景 | rembg、onnxruntime |
 | `plugins/safety_review` | 检测并马赛克露骨区域，附手动编辑器与数据集导出 | 照片用 nudenet + onnxruntime，动漫用 ultralytics + huggingface_hub |
@@ -51,6 +51,8 @@ GPU 显影保留为可选批量加速。新批量导出对话框默认 CPU，需
 | `languages/spanish_translation` | 在语言菜单中加入西班牙语（Español） | — |
 
 “—”表示该插件只靠 Imervue 的默认依赖即可运行。
+
+桌面宠物集成需要在 Imervue 的 Python 环境安装 Rigora。未安装时，插件仍可加载并显示禁用提示，不会启动网络监听器。
 
 ## 编写插件
 
