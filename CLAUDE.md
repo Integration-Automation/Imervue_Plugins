@@ -26,3 +26,9 @@ Workspace rule shared by every repository under `D:\Codes` (full text: `D:\Codes
 - **`progress.md`** holds outstanding work only.
 - **No `docs/` directory here.** Any new top-level directory would show up as a plugin category in every Imervue downloader already shipped. The update log for this repository lives in Imervue's `docs/updates/` under the tag `#Imervue_Plugins`.
 - **`architecture.md`** is the short overview of the repository layout and the download contract; update it in the same commit when the layout or contract changes.
+
+## Git worktrees: merge and remove
+
+- Every git worktree created for a task must be finished off: merge its branch back into the branch it was started from, then remove the worktree (`git worktree remove <path>`) and delete its branch (`git branch -d <branch>`).
+- Do not leave worktrees behind when the work is done; check `git worktree list` before ending the task.
+- If a worktree cannot be merged yet, say so explicitly instead of leaving it behind silently.
