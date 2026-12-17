@@ -15,7 +15,8 @@
 
 Official plugins for [Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue), the GPU-accelerated image viewer.
 
-GPU Develop remains an optional batch-export accelerator. New Batch Export dialogs default to CPU; choose the GPU explicitly under Render on. Mixed GPU color stages may differ from CPU byte values; enabled threshold or posterize now render the entire recipe on CPU to avoid amplified rounding differences. Modify previews and canonical CPU exports share the same 8-bit sRGB pipeline; embedded wider-gamut profiles are normalized once and exports carry an sRGB profile unless metadata is removed. This is not a linear HDR or wide-gamut editing pipeline. wgpu stays optional in the plugin, which has no model weights; missing devices or runtime failures fall back to CPU. Fixed 640k/24MP/60MP timing and pixel reports document the decision to keep CPU previews.
+**Status:** maintained together with Imervue. The plugins are developed in the Imervue repository and mirrored
+here; they need Imervue itself and no separate install.
 
 ## Installing
 
@@ -24,6 +25,8 @@ In Imervue, open **Plugins → Download Plugins**, pick a plugin and click **Dow
 To install by hand, copy a plugin directory such as `plugins/npr_filters/` into that `plugins/` directory. The category level (`plugins/`, `languages/`) is dropped on install.
 
 Plugins that need a heavy package (onnxruntime, rembg, OpenCV, ...) offer to install it the first time you use the feature that needs it. The ONNX-based plugins look for model files in a `models/` folder inside their own plugin directory; those files are not downloaded, so put the model you want to use there. A plugin written against a newer Imervue can fail to load on an older one; update Imervue if that happens.
+
+### Managing plugins
 
 `Manage Plugins` shows per-window load failures and shared dependency, download, model and backend states with reasons. Loaded means optional capabilities are checked on use; shared tool results retain selected model/backend options and CPU fallback reasons. Downloads and retries preserve working installations, models and assets; concurrent installs of the same plugin/interpreter are refused. Dependency dialogs cancel without blocking, and failed imports cannot report success. `Reload Plugins` reads fresh code in each window; GPU Develop retains providers used by other windows and requires plugin API 3. After downloading or retrying, reload each open window (or restart).
 
@@ -40,6 +43,7 @@ Plugins that need a heavy package (onnxruntime, rembg, OpenCV, ...) offer to ins
 | `plugins/ai_portrait_relight` | Directional portrait relighting, heuristic or ONNX | onnxruntime for the ONNX path |
 | `plugins/ai_smart_resize` | Content-aware resize (seam carving) | — |
 | `plugins/ai_style_transfer` | Fast neural style transfer with ONNX style models | onnxruntime |
+| `plugins/gpu_develop` | Render Develop recipes on a discrete GPU during Batch Export (*Render on*); falls back to the CPU | wgpu, installed on first use; a discrete GPU; plugin API 3 |
 | `plugins/cloud_share` | Upload the current image to WebDAV or Imgur (HTTPS only) | — |
 | `plugins/npr_filters` | Pencil sketch, oil painting, watercolour and line-art styles | opencv-python |
 | `plugins/object_splitter` | Remove the background and save each object as its own transparent PNG | rembg, onnxruntime |
@@ -52,6 +56,12 @@ Plugins that need a heavy package (onnxruntime, rembg, OpenCV, ...) offer to ins
 
 "—" means the plugin runs on Imervue's default dependencies.
 
+### GPU Develop
+
+GPU Develop remains an optional batch-export accelerator. New Batch Export dialogs default to CPU; choose the GPU explicitly under Render on. Mixed GPU color stages may differ from CPU byte values; enabled threshold or posterize render the entire recipe on CPU to avoid amplified rounding differences. Modify previews and canonical CPU exports share the same 8-bit sRGB pipeline; embedded wider-gamut profiles are normalized once and exports carry an sRGB profile unless metadata is removed. This is not a linear HDR or wide-gamut editing pipeline. wgpu stays optional in the plugin, which has no model weights; missing devices or runtime failures fall back to CPU. Fixed 640k/24MP/60MP timing and pixel reports document the decision to keep CPU previews.
+
+### Desktop Pet Integrations
+
 Desktop Pet Integrations requires Rigora in Imervue's Python environment. Without Rigora, the plugin still loads and displays a disabled notice; its network listeners do not start.
 
 ## Writing a plugin
@@ -62,4 +72,4 @@ Plugins are developed and tested in the Imervue repository under `plugins/<name>
 
 ## License
 
-See [LICENSE](LICENSE).
+[MIT](LICENSE).
