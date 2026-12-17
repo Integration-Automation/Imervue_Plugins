@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-Offizielle Plugins für [Imervue](https://github.com/JeffreyChen-s-Utils/Imervue), den GPU-beschleunigten Bildbetrachter.
+Offizielle Plugins für [Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue), den GPU-beschleunigten Bildbetrachter.
 
 GPU Develop bleibt optional für Batch-Export. Neue Dialoge wählen CPU; GPU unter Render on ausdrücklich auswählen. Gemischte GPU-Farboperationen können andere Bytewerte liefern; aktiver Threshold oder Posterize rendert das ganze Rezept auf CPU, damit Rundungsfehler nicht verstärkt werden. Modify und CPU-Export teilen die 8-Bit-sRGB-Pipeline; eingebettete Profile werden einmal normalisiert, Exporte erhalten sRGB außer bei entfernten Metadaten. Keine lineare HDR-/Wide-Gamut-Bearbeitung. wgpu bleibt optional im Plugin, ohne Modellgewichte; fehlende Geräte/Laufzeitfehler fallen auf CPU zurück. Messungen für 640k/24MP/60MP dokumentieren die Entscheidung für CPU-Vorschauen.
 
@@ -56,7 +56,7 @@ Die Desktop-Haustier-Integration benötigt Rigora in der Python-Umgebung von Ime
 
 ## Ein Plugin schreiben
 
-Die Plugin-API (Hooks, Erkennung, Abhängigkeiten, Hintergrundarbeit, i18n, Verteilungsregeln) ist an einer Stelle dokumentiert: [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) im Imervue-Repository.
+Die Plugin-API (Hooks, Erkennung, Abhängigkeiten, Hintergrundarbeit, i18n, Verteilungsregeln) ist an einer Stelle dokumentiert: [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) im Imervue-Repository.
 
 Plugins werden im Imervue-Repository unter `plugins/<name>/` entwickelt und getestet und hierher gespiegelt; dieses Repository enthält keinen eigenen Code. Halte jede Datei, die ein Plugin benötigt, direkt in seinem Verzeichnis: Der Downloader ruft keine Unterverzeichnisse ab.
 

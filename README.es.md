@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-Complementos oficiales para [Imervue](https://github.com/JeffreyChen-s-Utils/Imervue), el visor de imágenes acelerado por GPU.
+Complementos oficiales para [Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue), el visor de imágenes acelerado por GPU.
 
 GPU Develop sigue como acelerador opcional de exportación por lotes. Nuevos diálogos eligen CPU; seleccionar GPU explícitamente en Procesar en. Las etapas de color mixtas pueden diferir en bytes; umbral o posterización activados procesan toda la receta en CPU para evitar amplificar redondeos. Modify y exportación CPU usan sRGB de 8 bits; perfiles incrustados se normalizan una vez y las salidas llevan sRGB salvo al quitar metadatos. No es edición HDR lineal ni de gama amplia. wgpu opcional en el plugin, sin pesos de modelos; fallos/dispositivos ausentes usan CPU. Informes 640k/24MP/60MP documentan mantener vistas previas CPU.
 
@@ -56,7 +56,7 @@ La integración de mascotas de escritorio requiere Rigora en el entorno Python d
 
 ## Escribir un complemento
 
-La API de complementos (hooks, descubrimiento, dependencias, trabajo en segundo plano, i18n, reglas de distribución) está documentada en un solo lugar: [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) en el repositorio de Imervue.
+La API de complementos (hooks, descubrimiento, dependencias, trabajo en segundo plano, i18n, reglas de distribución) está documentada en un solo lugar: [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) en el repositorio de Imervue.
 
 Los complementos se desarrollan y prueban en el repositorio de Imervue bajo `plugins/<name>/` y se reflejan aquí; este repositorio no contiene código propio. Mantén todos los archivos que necesita un complemento directamente dentro de su directorio: el descargador no obtiene subdirectorios.
 

@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-GPU アクセラレーション対応の画像ビューア [Imervue](https://github.com/JeffreyChen-s-Utils/Imervue) の公式プラグインです。
+GPU アクセラレーション対応の画像ビューア [Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue) の公式プラグインです。
 
 GPU 現像は任意の一括出力アクセラレーターです。新しい出力ダイアログは CPU を選び、処理デバイスで GPU を明示選択できます。混合色処理では CPU とバイト値が異なることがあり、しきい値・ポスタリゼーション有効時はレシピ全体を CPU で処理して丸め誤差の増幅を防ぎます。Modify プレビューと標準 CPU 出力は 8 ビット sRGB を共有し、埋め込みプロファイルを一度だけ変換、メタデータを除く場合以外は sRGB を付けます。線形 HDR・広色域編集ではありません。wgpu は任意プラグイン内、モデル重みなし。装置不足・実行失敗は CPU に戻ります。64万/24MP/60MP の速度・画素測定で CPU プレビュー維持を記録しました。
 
@@ -56,7 +56,7 @@ Imervue で **Plugins → Download Plugins** を開き、プラグインを選�
 
 ## プラグインの作成
 
-プラグイン API（フック、検出、依存関係、バックグラウンド処理、i18n、配布ルール）は一箇所にまとめて記載されています。Imervue リポジトリ内の [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) を参照してください。
+プラグイン API（フック、検出、依存関係、バックグラウンド処理、i18n、配布ルール）は一箇所にまとめて記載されています。Imervue リポジトリ内の [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) を参照してください。
 
 プラグインは Imervue リポジトリの `plugins/<name>/` 以下で開発・テストされ、ここにミラーリングされます。このリポジトリ自体はコードを持ちません。プラグインが必要とするすべてのファイルをそのディレクトリの直下に置いてください。ダウンローダはサブディレクトリを取得しません。
 
