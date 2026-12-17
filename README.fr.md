@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-Extensions officielles pour [Imervue](https://github.com/JeffreyChen-s-Utils/Imervue), la visionneuse d'images accélérée par GPU.
+Extensions officielles pour [Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue), la visionneuse d'images accélérée par GPU.
 
 GPU Develop reste un accélérateur optionnel d’export par lots. Les nouveaux dialogues choisissent CPU ; GPU à sélectionner explicitement sous Render on. Les opérations couleur mixtes peuvent différer en octets ; seuil ou postérisation activés rendent toute la recette sur CPU pour éviter l’amplification des arrondis. Modify et export CPU partagent sRGB 8 bits ; profils incorporés normalisés une fois, export avec sRGB sauf suppression des métadonnées. Pas d’édition HDR linéaire ni large gamut. wgpu optionnel dans le plugin, sans poids de modèle ; appareil absent/erreur utilisent CPU. Rapports 640k/24MP/60MP justifient les aperçus CPU.
 
@@ -56,7 +56,7 @@ L’intégration des animaux de bureau nécessite Rigora dans l’environnement 
 
 ## Écrire une extension
 
-L'API d'extension (hooks, découverte, dépendances, travail en arrière-plan, i18n, règles de distribution) est documentée en un seul endroit : [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) dans le dépôt Imervue.
+L'API d'extension (hooks, découverte, dépendances, travail en arrière-plan, i18n, règles de distribution) est documentée en un seul endroit : [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) dans le dépôt Imervue.
 
 Les extensions sont développées et testées dans le dépôt Imervue sous `plugins/<name>/` puis reflétées ici ; ce dépôt ne contient aucun code propre. Gardez chaque fichier dont une extension a besoin directement dans son répertoire : le téléchargeur ne récupère pas les sous-répertoires.
 

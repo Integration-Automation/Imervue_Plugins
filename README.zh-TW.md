@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-[Imervue](https://github.com/JeffreyChen-s-Utils/Imervue) 的官方外掛，這是一款 GPU 加速的圖片檢視器。
+[Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue) 的官方外掛，這是一款 GPU 加速的圖片檢視器。
 
 GPU 顯影維持可選的批次加速。新的批次匯出對話框預設 CPU，需在運算裝置明確選擇 GPU。混合色彩階段可能與 CPU 的位元組值不同；啟用二值化或色階量化時，整個配方改由 CPU 渲染，避免放大捨入差異。Modify 預覽與標準 CPU 匯出使用相同的 8 位元 sRGB 流程，嵌入的廣色域描述檔只轉換一次，匯出附帶 sRGB 描述檔，移除中繼資料時除外。這不是線性 HDR 或廣色域編輯流程。wgpu 留在可選外掛中，外掛不下載模型權重；缺少裝置或執行失敗會降級 CPU。固定 64 萬／24MP／60MP 速度及像素報告記錄維持 CPU 預覽的決定。
 
@@ -56,7 +56,7 @@ GPU 顯影維持可選的批次加速。新的批次匯出對話框預設 CPU，
 
 ## 撰寫外掛
 
-外掛 API（鉤子、探索、相依套件、背景工作、i18n、發佈規則）都集中記載在一個地方：Imervue 儲存庫中的 [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md)。
+外掛 API（鉤子、探索、相依套件、背景工作、i18n、發佈規則）都集中記載在一個地方：Imervue 儲存庫中的 [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md)。
 
 外掛是在 Imervue 儲存庫的 `plugins/<name>/` 底下開發與測試，再鏡像到這裡；本儲存庫本身不含任何程式碼。請把外掛需要的每個檔案都直接放在它的目錄裡：下載器不會抓取子目錄。
 

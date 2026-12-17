@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-Official plugins for [Imervue](https://github.com/JeffreyChen-s-Utils/Imervue), the GPU-accelerated image viewer.
+Official plugins for [Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue), the GPU-accelerated image viewer.
 
 GPU Develop remains an optional batch-export accelerator. New Batch Export dialogs default to CPU; choose the GPU explicitly under Render on. Mixed GPU color stages may differ from CPU byte values; enabled threshold or posterize now render the entire recipe on CPU to avoid amplified rounding differences. Modify previews and canonical CPU exports share the same 8-bit sRGB pipeline; embedded wider-gamut profiles are normalized once and exports carry an sRGB profile unless metadata is removed. This is not a linear HDR or wide-gamut editing pipeline. wgpu stays optional in the plugin, which has no model weights; missing devices or runtime failures fall back to CPU. Fixed 640k/24MP/60MP timing and pixel reports document the decision to keep CPU previews.
 
@@ -56,7 +56,7 @@ Desktop Pet Integrations requires Rigora in Imervue's Python environment. Withou
 
 ## Writing a plugin
 
-The plugin API (hooks, discovery, dependencies, background work, i18n, distribution rules) is documented in one place: [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) in the Imervue repository.
+The plugin API (hooks, discovery, dependencies, background work, i18n, distribution rules) is documented in one place: [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md) in the Imervue repository.
 
 Plugins are developed and tested in the Imervue repository under `plugins/<name>/` and mirrored here; this repository holds no code of its own. Keep every file a plugin needs directly inside its directory: the downloader does not fetch subdirectories.
 

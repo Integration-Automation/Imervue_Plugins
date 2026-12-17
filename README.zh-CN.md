@@ -13,7 +13,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-[Imervue](https://github.com/JeffreyChen-s-Utils/Imervue) 的官方插件，这是一款 GPU 加速的图片查看器。
+[Imervue](https://github.com/Jeffrey-Tool-Projects/Imervue) 的官方插件，这是一款 GPU 加速的图片查看器。
 
 GPU 显影保留为可选批量加速。新批量导出对话框默认 CPU，需在运算设备明确选择 GPU。混合色彩阶段可能与 CPU 字节值不同；启用二值化或色阶量化时，整个配方由 CPU 渲染，避免放大舍入误差。Modify 预览与标准 CPU 导出使用同一 8 位 sRGB 流程，嵌入的广色域配置文件只转换一次，导出附带 sRGB 配置，移除元数据时除外。这不是线性 HDR 或广色域编辑流程。wgpu 保留在可选插件中，不下载模型权重；设备缺失或运行失败降级 CPU。固定 64 万／24MP／60MP 速度与像素报告记录保留 CPU 预览的决定。
 
@@ -56,7 +56,7 @@ GPU 显影保留为可选批量加速。新批量导出对话框默认 CPU，需
 
 ## 编写插件
 
-插件 API（钩子、发现、依赖、后台工作、i18n、发布规则）都集中记录在一个地方：Imervue 仓库中的 [`PLUGIN_DEV_GUIDE.md`](https://github.com/JeffreyChen-s-Utils/Imervue/blob/main/PLUGIN_DEV_GUIDE.md)。
+插件 API（钩子、发现、依赖、后台工作、i18n、发布规则）都集中记录在一个地方：Imervue 仓库中的 [`PLUGIN_DEV_GUIDE.md`](https://github.com/Jeffrey-Tool-Projects/Imervue/blob/main/PLUGIN_DEV_GUIDE.md)。
 
 插件是在 Imervue 仓库的 `plugins/<name>/` 下开发与测试，再镜像到这里；本仓库本身不含任何代码。请把插件需要的每个文件都直接放在它的目录里：下载器不会抓取子目录。
 
